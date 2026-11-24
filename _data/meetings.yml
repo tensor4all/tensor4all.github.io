@@ -1,6 +1,12 @@
 # Monthly online meetings, newest first.
 # kind: developer | talk
 # time: shown for upcoming meetings only. Zoom links go to the mailing list, never here.
+- date: 2026-11-24
+  kind: developer
+  note: Activity per month, colmat (the faer fork as its own library), the new logos, a new name for tensor4all-rs, the tenferro paper and tenferro-sci-rs.
+  links:
+    - label: slides
+      url: https://github.com/tensor4all/tensor4all-meta/blob/main/slides/tensor4all20261124.pdf
 - date: 2026-10-27
   kind: developer
   time: "14:00 CET / 09:00 EDT / 22:00 JST"
