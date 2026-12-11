@@ -1,0 +1,73 @@
+# Account to name table for the Active developers list on the about page.
+# scripts/update_developers.py counts pull requests merged into public
+# tensor4all repositories. Someone active but missing here is not shown;
+# the monthly run lists them so that they can be added.
+#
+# Write a name only if the person shows it on their GitHub profile or has
+# agreed to it. An entry without a name is shown by GitHub handle only.
+#
+# people:
+#   github-login:
+#     name: Full Name                  (optional, see above)
+#     affiliation: Short affiliation   (optional)
+#     always: true                     (optional, show even without recent PRs)
+window_days: 183
+min_prs: 1
+exclude:
+  - shinaoka            # coordinator, listed separately
+people:
+  Ken-physics:
+    name: Ken Inayoshi
+    affiliation: Saitama University
+  nogaki:
+    name: Kosuke Nogaki
+    affiliation: Niigata University
+  maxsroda:
+    name: Maksymilian Środa
+  bschindler37:
+    name: Bastian Schindler
+    affiliation: University of Hamburg
+  terasakisatoshi:
+    name: Satoshi Terasaki
+  sakuraba07:
+    name: Reona Sakuraba
+  MartinMikkelsen:
+    affiliation: University of Copenhagen
+  chenningyuan:
+    name: Ning-Yuan Chen
+  Ryo-wtnb11:
+    affiliation: Osaka University
+  thkloss:
+    name: Thomas Kloss
+    affiliation: Institut Néel, CNRS Grenoble
+  NepomukRitz:
+    name: Nepomuk Ritz
+  apkille:
+    name: Andrew Kille
+    affiliation: NYU and Flatiron Institute
+  lingrui96:
+    name: Lingrui Cheng
+    affiliation: LMU and TUM
+  simonb282:
+    name: Simon Becker
+  sakurairihito:
+    name: Rihito Sakurai
+  SamuelBadr:
+    name: Samuel Badr
+    affiliation: TU Wien
+  frankebel:
+    name: Frank Ebel
+  fredriksknese:
+    name: Fredrik Karlsson
+  Fanerst:
+    name: Feng Pan
+    affiliation: Singapore University of Technology and Design
+  GiggleLiu:
+    name: Jin-Guo Liu
+    affiliation: HKUST (Guangzhou)
+  MFrankenbach:
+    name: Markus Kilian Frankenbach
+    affiliation: LMU Munich
+  MattJean: {}
+  hz-xiaxz: {}
+  ultimatile: {}

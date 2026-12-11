@@ -27,7 +27,7 @@
     <a href="{{ '/learn.html' | relative_url }}"{% if u == "/learn.html" or u == "/reference.html" or u contains "/lecture/" or u contains "/juliatutorials/" or u contains "/workshop/" or u == "/faq.html" %} aria-current="page"{% endif %}>Learn</a>
     <a href="{{ '/community.html' | relative_url }}"{% if u == "/community.html" or u == "/matrix.html" %} aria-current="page"{% endif %}>Community</a>
     <a href="{{ '/blog/' | relative_url }}"{% if u contains "/blog/" %} aria-current="page"{% endif %}>Blog</a>
-    <a href="{{ '/about.html' | relative_url }}"{% if u == "/about.html" %} aria-current="page"{% endif %}>About</a>
+    <a href="{{ '/about.html' | relative_url }}"{% if u == "/about.html" or u == "/contributions.html" %} aria-current="page"{% endif %}>About</a>
   </nav>
   <a class="gh" href="https://github.com/tensor4all" aria-label="tensor4all on GitHub">GitHub</a>
 </div></header>

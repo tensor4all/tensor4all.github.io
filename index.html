@@ -8,7 +8,7 @@ description: An open community building tensor network methods and a Rust softwa
 <section class="hero">
   <p class="hero-logo"><img class="logo-light" src="{{ '/assets/logo/tensor4all-wordmark.svg' | relative_url }}" alt="tensor4all"><img class="logo-dark" src="{{ '/assets/logo/tensor4all-wordmark-dark.svg' | relative_url }}" alt="" aria-hidden="true"></p>
   <h1>Tensor networks, and the Rust stack for computational physics underneath them</h1>
-  <p class="lead">We are an open research community working on tensor cross interpolation, quantics tensor trains and tree tensor networks. To run them we build a layered Rust stack, from strided kernels and batched linear algebra up to a tensor runtime with autodiff, that any computational physics code can use.</p>
+  <p class="lead">We are an open research community working on tensor cross interpolation, quantics tensor trains and tree tensor networks. To run them we build a layered Rust stack, from a shared thread substrate and dense linear algebra up to a tensor runtime with autodiff, that any computational physics code can use.</p>
   <div class="actions">
     <a class="btn primary" href="#rust">Explore the Rust stack</a>
     <a class="btn" href="{{ '/matrix.html' | relative_url }}">Join us on Matrix</a>
@@ -46,19 +46,21 @@ description: An open community building tensor network methods and a Rust softwa
     <div class="card feature">
       <span class="tag backend">tensor runtime</span>
       <h3><a href="https://github.com/tensor4all/tenferro-rs">tenferro-rs</a></h3>
-      <p>Dense tensors with einsum, linear algebra and FFT on CPU, CUDA and XLA backends, plus eager and traced automatic differentiation (VJP, JVP, higher order). Column major, with explicit device and thread control. <span class="pill ok">crates.io 0.7.1</span></p>
+      <p>Dense tensors with einsum, linear algebra and FFT on CPU, CUDA and XLA backends, plus eager and traced automatic differentiation (VJP, JVP, higher order). Column major, with explicit device and thread control. <a class="badge" href="https://crates.io/crates/tenferro-runtime"><img src="https://img.shields.io/crates/v/tenferro-runtime?label=tenferro" alt="tenferro on crates.io"></a></p>
+      <p>Next on top of it: <a href="https://github.com/tensor4all/tenferro-sci-rs">tenferro-sci-rs</a>, Krylov solvers, optimizers, special functions and integrators in the role SciPy plays for NumPy. <span class="pill wip">planned</span></p>
       <a class="go" href="https://tensor4all.org/tenferro-rs/">Documentation &rarr;</a>
     </div>
     <div class="card">
       <span class="tag backend">building blocks</span>
       <h3>Kernels you can use without tenferro</h3>
       <ul>
+        <li><a href="https://github.com/tensor4all/threadteam-rs">threadteam-rs</a>: OpenMP style thread teams that every layer shares, with pinning, barriers and wait policies</li>
+        <li><a href="https://github.com/tensor4all/colmat-rs">colmat</a>: pure Rust dense linear algebra, a fork of <a href="https://github.com/sarah-quinones/faer-rs">faer</a> by Sarah Quinones that runs on a threadteam you pass in</li>
         <li><a href="https://github.com/tensor4all/strided-rs">strided-rs</a>: strided views and permutation kernels</li>
         <li><a href="https://github.com/tensor4all/tcontract-rs">tcontract</a>: binary contraction over arbitrary strides, with a C ABI</li>
         <li><a href="https://github.com/tensor4all/tlinalg-rs">tlinalg</a>: batched SVD, QR, LU, Cholesky and eigensolvers, optionally parallelized along the batch dimension, with a C API</li>
         <li><a href="https://github.com/tensor4all/cpueinsum-rs">cpueinsum</a>: N-ary einsum with a caller supplied order, with a C API</li>
         <li><a href="https://github.com/tensor4all/hataori-rs">hataori</a>: map and pmap over Rayon and MPI</li>
-            <li><a href="https://github.com/tensor4all/faer">t4a-faer</a>: our fork of <a href="https://github.com/sarah-quinones/faer-rs">faer</a> with strided and batched entry points</li>
       </ul>
     </div>
     <div class="card">
@@ -80,11 +82,13 @@ description: An open community building tensor network methods and a Rust softwa
     </div>
     <div class="card">
       <h3>Measured in the open</h3>
-      <p>Reproducible CPU and GPU comparisons against PyTorch and JAX live in <a href="https://github.com/tensor4all/tenferro-benchmark">tenferro-benchmark</a>, keyed by commit and hardware. The core libraries each have <a href="{{ '/software.html#benchmarks' | relative_url }}">its own benchmark repository</a>.</p>
+      <p>Benchmarks are keyed by commit and hardware, and they show where vendor libraries still win. <a href="https://tensor4all.org/colmat-benchmark/">colmat</a> is compared with MKL, OpenBLAS and AOCL, and <a href="https://tensor4all.org/tenferro-benchmark/">tenferro</a> with PyTorch and JAX. <a href="{{ '/software.html#benchmarks' | relative_url }}">All benchmark results</a>.</p>
     </div>
   </div>
 
   <div class="actions">
+    <a class="btn primary" href="{{ '/software.html#benchmarks' | relative_url }}">Benchmark results</a>
+    <a class="btn" href="https://github.com/tensor4all/tenferro-examples">Runnable examples</a>
     <a class="btn" href="/tensor4all-meta/stack/users.html">Guide for tensor network users</a>
     <a class="btn" href="/tensor4all-meta/stack/backend.html">Guide for backend developers</a>
     <a class="btn" href="{{ '/blog/introducing-tenferro-rs/' | relative_url }}">Why we built tenferro-rs</a>

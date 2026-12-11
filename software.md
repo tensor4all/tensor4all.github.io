@@ -39,7 +39,7 @@ tensor4all maintains two generations of software. The established C++, Python an
 
 ## The Rust stack <span class="new">New</span> {#rust}
 
-A layered set of Rust libraries. Each layer depends only on the layers below it, and each can be used on its own. All of them pass explicit execution contexts instead of starting hidden thread pools, so they compose predictably inside MPI programs, Julia sessions and other host codes.
+A layered set of Rust libraries. Each layer depends only on the layers below it, and each can be used on its own. All of them pass explicit execution contexts instead of starting hidden thread pools, so they compose predictably inside MPI programs, Julia sessions and other host codes. How the stack relates to ndarray, faer, Burn, Rayon and other crates is in <a href="/tensor4all-meta/stack/#others">Where it fits among other Rust crates</a>.
 
 <figure class="figure">
   <div class="map-scroll"><div class="stack-map" data-focus="all"></div></div>
@@ -69,10 +69,25 @@ A layered set of Rust libraries. Each layer depends only on the layers below it,
     <p>Ready for production use with a relatively stable API. Start with <code>tenferro-runtime</code>, <code>tenferro-cpu</code> and the operation crates you need. Background: <a href="{{ '/blog/introducing-tenferro-rs/' | relative_url }}">Introducing tenferro-rs</a> (<a href="{{ '/blog/introducing-tenferro-rs-ja/' | relative_url }}">日本語</a>, <a href="{{ '/blog/introducing-tenferro-rs-zh/' | relative_url }}">中文</a>).</p>
   </div>
   <ul class="facts">
-    <li><span class="pill ok">crates.io 0.7.1</span></li>
+    <li><a class="badge" href="https://crates.io/crates/tenferro-runtime"><img src="https://img.shields.io/crates/v/tenferro-runtime?label=tenferro" alt="tenferro on crates.io"></a></li>
     <li><a href="https://tensor4all.org/tenferro-rs/">Documentation</a></li>
     <li><a href="https://github.com/tensor4all/tenferro-rs">Source</a></li>
     <li><a href="https://tensor4all.org/tenferro-benchmark/">Benchmark results vs PyTorch and JAX</a> (<a href="https://github.com/tensor4all/tenferro-benchmark">repository</a>)</li>
+    <li><a href="https://github.com/tensor4all/tenferro-examples">Runnable examples</a></li>
+  </ul>
+</div>
+
+### tenferro-sci-rs: numerical algorithms {#tenferro-sci-rs}
+
+<div class="lib">
+  <div>
+    <p>General numerical algorithms on top of tenferro-rs, in the role SciPy plays for NumPy: Krylov solvers, optimizers, special functions, integrators and interpolation. Algorithms that need only vector operations live in pure Rust cores that do not depend on tenferro, so any Rust code can use them.</p>
+    <p>Just started. No crate is published yet.</p>
+  </div>
+  <ul class="facts">
+    <li><span class="pill wip">planned</span></li>
+    <li><a href="https://github.com/tensor4all/tenferro-sci-rs">Source</a></li>
+    <li><a href="https://github.com/tensor4all/tensor4all-meta/blob/main/docs/design/tenferro-sci.md">Design</a></li>
   </ul>
 </div>
 
@@ -82,13 +97,23 @@ These libraries know nothing about tensor networks or about tenferro's tensor ty
 
 <div class="cards">
   <div class="card">
+    <h3><a href="https://github.com/tensor4all/threadteam-rs">threadteam-rs</a></h3>
+    <p>The one owner of CPU threads for the whole stack: OpenMP style teams with barriers, nested sub-teams, pinning and wait policies. Any Rust code can take its threads from the same pool. <a href="https://docs.rs/threadteam">Documentation</a>.</p>
+    <a class="badge" href="https://crates.io/crates/threadteam"><img src="https://img.shields.io/crates/v/threadteam" alt="threadteam on crates.io"></a>
+  </div>
+  <div class="card">
+    <h3><a href="https://github.com/tensor4all/colmat-rs">colmat</a></h3>
+    <p>Pure Rust dense linear algebra. It started as a fork of <a href="https://github.com/sarah-quinones/faer-rs">faer</a>, the library by Sarah Quinones, and its API has since diverged, so it is not a drop-in replacement for faer. It has no global thread pool: the caller passes a threadteam. It is checked nightly against the LAPACK 3.12 test suites. <a href="https://tensor4all.org/colmat-rs/">Documentation</a>, <a href="https://tensor4all.org/colmat-benchmark/">benchmark results</a> against MKL, OpenBLAS and AOCL.</p>
+    <a class="badge" href="https://crates.io/crates/colmat"><img src="https://img.shields.io/crates/v/colmat" alt="colmat on crates.io"></a>
+  </div>
+  <div class="card">
     <h3><a href="https://github.com/tensor4all/tcontract-rs">tcontract</a></h3>
     <p>Binary tensor contraction over arbitrary strides, with a TAPP and DLPack C ABI. <a href="https://tensor4all.org/tcontract-benchmark/">Benchmark results</a>.</p>
     <span class="pill wip">git</span>
   </div>
   <div class="card">
     <h3><a href="https://github.com/tensor4all/tlinalg-rs">tlinalg</a></h3>
-    <p>Batched SVD, QR, LU, Cholesky and eigensolvers, faer backed or LAPACK backed, optionally parallelized along the batch dimension, with a C API. <a href="https://tensor4all.org/tlinalg-benchmark/">Benchmark results</a>.</p>
+    <p>Batched SVD, QR, LU, Cholesky and eigensolvers, colmat backed or LAPACK backed, optionally parallelized along the batch dimension, with a C API. <a href="https://tensor4all.org/tlinalg-benchmark/">Benchmark results</a>.</p>
     <span class="pill wip">git</span>
   </div>
   <div class="card">
@@ -99,17 +124,12 @@ These libraries know nothing about tensor networks or about tenferro's tensor ty
   <div class="card">
     <h3><a href="https://github.com/tensor4all/strided-rs">strided-rs</a></h3>
     <p>The strided view types every layer shares, with permutation and elementwise kernels. <a href="https://github.com/tensor4all/strided-rs-benchmark-suite">Benchmarks</a>.</p>
-    <span class="pill ok">crates.io 0.4.8</span>
+    <a class="badge" href="https://crates.io/crates/strided-view"><img src="https://img.shields.io/crates/v/strided-view" alt="strided-view on crates.io"></a>
   </div>
   <div class="card">
     <h3><a href="https://github.com/tensor4all/hataori-rs">hataori</a></h3>
     <p>Data parallel map and pmap over serial, Rayon, MPI and hybrid execution.</p>
     <span class="pill wip">git</span>
-  </div>
-  <div class="card">
-    <h3><a href="https://github.com/tensor4all/faer">t4a-faer</a></h3>
-    <p>Our fork of <a href="https://github.com/sarah-quinones/faer-rs">faer</a>, the pure Rust linear algebra library by Sarah Quinones. It adds strided and batched entry points, caller owned workspaces, an explicit thread policy and numerical fixes; every change is recorded in its <a href="https://github.com/tensor4all/faer/blob/main/PATCHSET.md">patch ledger</a>. <a href="https://tensor4all.org/faer-benchmark/">Benchmark results</a> against upstream.</p>
-    <span class="pill ok">crates.io t4a-faer 0.24.4</span>
   </div>
 </div>
 
@@ -123,7 +143,7 @@ Performance claims are backed by public benchmark repositories, kept separate fr
 | [tcontract-benchmark](https://tensor4all.org/tcontract-benchmark/) | [source](https://github.com/tensor4all/tcontract-benchmark) | Binary strided contraction in tcontract |
 | [tlinalg-benchmark](https://tensor4all.org/tlinalg-benchmark/) | [source](https://github.com/tensor4all/tlinalg-benchmark) | Batched factorizations in tlinalg |
 | [cpueinsum-benchmark](https://tensor4all.org/cpueinsum-benchmark/) | [source](https://github.com/tensor4all/cpueinsum-benchmark) | N-ary einsum in cpueinsum over a standardized instance corpus |
-| [faer-benchmark](https://tensor4all.org/faer-benchmark/) | [source](https://github.com/tensor4all/faer-benchmark) | The t4a-faer fork against upstream faer, keyed by fork commit and upstream revision |
+| [colmat-benchmark](https://tensor4all.org/colmat-benchmark/) | [source](https://github.com/tensor4all/colmat-benchmark) | colmat dense linear algebra against MKL, OpenBLAS and AOCL, including the cases where they win |
 | (repository only) | [tensor4all-benchmark](https://github.com/tensor4all/tensor4all-benchmark) | Tensor network algorithms in tensor4all-rs: QTT products and MPO-MPO contraction |
 | (repository only) | [strided-rs-benchmark-suite](https://github.com/tensor4all/strided-rs-benchmark-suite) | strided-rs kernels against HPTT, Julia Base and Strided.jl |
 

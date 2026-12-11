@@ -8,6 +8,7 @@ kramdown:
 exclude:
   - docs/superpowers
   - README.md
+  - scripts
 plugins:
   - jekyll-optional-front-matter
   - jekyll-default-layout
