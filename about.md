@@ -17,8 +17,6 @@ These groups are committed to developing the Rust stack over the long term.
 
 Hiroshi Shinaoka coordinates the community for now. We keep the organization deliberately light.
 
-The Center for Computational Quantum Physics (CCQ) at the Flatiron Institute stays loosely in the loop.
-
 ## Active developers
 
 Everyone with a pull request merged into a public tensor4all repository since {{ site.data.developers.since | date: "%B %-d, %Y" }}. The list is updated every month.
