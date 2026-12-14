@@ -159,7 +159,7 @@ def main():
         lines.append(f"    affiliation: {quote(p['affiliation'])}")
     with open(OUTPUT, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print(f"{len(people)} active developers since {since}; counts:",
+    print(f"{len(people)} recent contributors since {since}; counts:",
           ", ".join(f"{k} {v}" for k, v in sorted(counts.items(), key=lambda x: -x[1])))
 
 

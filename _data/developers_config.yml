@@ -1,4 +1,4 @@
-# Account to name table for the Active developers list on the about page.
+# Account to name table for the Recent contributors list on the about page.
 # scripts/update_developers.py counts pull requests merged into public
 # tensor4all repositories. Someone active but missing here is not shown;
 # the monthly run lists them so that they can be added.

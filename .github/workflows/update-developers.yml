@@ -1,4 +1,4 @@
-name: Update active developers
+name: Update recent contributors
 
 # Monthly refresh of _data/developers.yml. The commit also rebuilds the site,
 # which moves past meetings off the home page.
@@ -24,5 +24,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add _data/developers.yml
-          git diff --cached --quiet || git commit -m "about: refresh active developers"
+          git diff --cached --quiet || git commit -m "about: refresh recent contributors"
           git push

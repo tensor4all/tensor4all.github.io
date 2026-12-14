@@ -36,7 +36,7 @@ Maintainers review and merge pull requests and decide the direction of each Rust
 
 **Volunteers welcome.** We are looking for more maintainers, especially for tenferro-sci-rs. If you would like to help maintain a repository, say so in the [Matrix space](matrix.html) or contact Hiroshi Shinaoka.
 
-## Active developers
+## Recent contributors
 
 Everyone with a pull request merged into a public tensor4all repository since {{ site.data.developers.since | date: "%B %-d, %Y" }}. The list is updated every month.
 
