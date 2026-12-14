@@ -4,6 +4,26 @@ We provide a list of references to the literature related to tensor cross interp
 
 *Please feel to contact us if you would like to add a relevant paper to this list or make a pull request [here](https://github.com/tensor4all/tensor4all.github.io).*
 
+* *Quantized Tensor-Train PageRank: Exact Ranks, Positive Approximations, and Structured Solvers*<br>
+El Hachimi Anas, Boubekraoui Maryam, Serra Capizzano Stefano<br>
+[arXiv:2612.07003](https://arxiv.org/abs/2612.07003)<br>
+This paper studies classical PageRank on product state spaces with tensor train and quantized tensor train representations, characterizing the exact TT ranks of the PageRank solution and deriving structured solvers.
+
+* *STeLLAR: Learning a Circuit Eigenbasis from Matrix-Vector Products to Serve All Matrix Powers with One Compressed Log-Spectrum*<br>
+Hiroki Hasegawa<br>
+[arXiv:2612.04000](https://arxiv.org/abs/2612.04000)<br>
+This paper learns a quantized tensor train representation of a log-spectrum from matrix-vector products alone, so that one compressed QTT serves all powers of the operator.
+
+* *Quantics tensor trains with exchange symmetry: Ground states and dynamics of the hydrogen molecule*<br>
+Qian-Can Chen, Yue Qiu, Ian P. McCulloch, Chia-Min Chung<br>
+[arXiv:2612.01208](https://arxiv.org/abs/2612.01208)<br>
+This paper encodes the exchange parity of identical particles as a Z2 quantum number of a quantics tensor train and applies it to the ground state and dynamics of the hydrogen molecule.
+
+* *Nonequilibrium susceptibilities near ordering instabilities: transient short-range order, thermalization, and finite-size effects in correlated lattice systems*<br>
+Nathan Perruchoud, Maksymilian Środa, Philipp Werner<br>
+[arXiv:2611.41648](https://arxiv.org/abs/2611.41648)<br>
+This paper compresses nonequilibrium Green's functions in time as quantics tensor trains to study susceptibilities and nonlocal correlations near ordering instabilities in correlated lattice models.
+
 * *Diagnosing phase transitions through time-scale entanglement*<br>
 Stefan Rohshap, Hirone Ishida, Frederic Bippus, Leonard M. Verhoff, Anna Kauch, Karsten Held, Hiroshi Shinaoka, Markus Wallerberger<br>
 [Phys. Rev. B 114, L291107 (2026)](https://doi.org/10.1103/znzs-rccp)<br>
