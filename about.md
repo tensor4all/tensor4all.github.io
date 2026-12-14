@@ -17,6 +17,25 @@ These groups are committed to developing the Rust stack over the long term.
 
 Hiroshi Shinaoka coordinates the community for now. We keep the organization deliberately light.
 
+## Maintainers
+
+Maintainers review and merge pull requests and decide the direction of each Rust repository. Hiroshi Shinaoka oversees the whole stack.
+
+| Repository | Maintainers |
+|---|---|
+| [tensor4all-rs](https://github.com/tensor4all/tensor4all-rs) | Hiroshi Shinaoka (lead), Satoshi Terasaki, Martin Mikkelsen |
+| [tenferro-rs](https://github.com/tensor4all/tenferro-rs) | Hiroshi Shinaoka (lead), Satoshi Terasaki, Ryo Watanabe, Jin-Guo Liu |
+| [tenferro-sci-rs](https://github.com/tensor4all/tenferro-sci-rs) | Hiroshi Shinaoka |
+| [tcontract-rs](https://github.com/tensor4all/tcontract-rs) | Jin-Guo Liu, Ryo Watanabe, Ning-Yuan Chen |
+| [tlinalg-rs](https://github.com/tensor4all/tlinalg-rs) | Jin-Guo Liu, Ryo Watanabe |
+| [colmat-rs](https://github.com/tensor4all/colmat-rs) | Satoshi Terasaki, Jin-Guo Liu |
+| [threadteam-rs](https://github.com/tensor4all/threadteam-rs) | Ryo Watanabe |
+| [strided-rs](https://github.com/tensor4all/strided-rs) | Ryo Watanabe |
+| [quanticsgrids-rs](https://github.com/tensor4all/quanticsgrids-rs) | Samuel Badr |
+| [pencil-rs](https://github.com/tensor4all/pencil-rs) | Kosuke Nogaki |
+
+**Volunteers welcome.** We are looking for more maintainers, especially for tenferro-sci-rs. If you would like to help maintain a repository, say so in the [Matrix space](matrix.html) or contact Hiroshi Shinaoka.
+
 ## Active developers
 
 Everyone with a pull request merged into a public tensor4all repository since {{ site.data.developers.since | date: "%B %-d, %Y" }}. The list is updated every month.
