@@ -23,9 +23,9 @@ These are the people who currently review and merge pull requests in each Rust r
 
 | Repository | Maintainers |
 |---|---|
-| [tensor4all-rs](https://github.com/tensor4all/tensor4all-rs) | Hiroshi Shinaoka, Satoshi Terasaki, Martin Mikkelsen |
+| [tensor4all-rs](https://github.com/tensor4all/tensor4all-rs) | Hiroshi Shinaoka, Satoshi Terasaki, Martin Mikkelsen, Lingrui Cheng |
 | [tenferro-rs](https://github.com/tensor4all/tenferro-rs) | Hiroshi Shinaoka, Satoshi Terasaki, Ryo Watanabe, Jin-Guo Liu |
-| [tenferro-sci-rs](https://github.com/tensor4all/tenferro-sci-rs) | Hiroshi Shinaoka |
+| [tenferro-sci-rs](https://github.com/tensor4all/tenferro-sci-rs) | Hiroshi Shinaoka, Lingrui Cheng |
 | [tcontract-rs](https://github.com/tensor4all/tcontract-rs) | Jin-Guo Liu, Ryo Watanabe, Ning-Yuan Chen |
 | [tlinalg-rs](https://github.com/tensor4all/tlinalg-rs) | Jin-Guo Liu, Ryo Watanabe |
 | [colmat-rs](https://github.com/tensor4all/colmat-rs) | Satoshi Terasaki, Jin-Guo Liu |
