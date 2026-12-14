@@ -19,12 +19,12 @@ Hiroshi Shinaoka coordinates the community for now. We keep the organization del
 
 ## Maintainers
 
-Maintainers review and merge pull requests and decide the direction of each Rust repository. Hiroshi Shinaoka oversees the whole stack.
+These are the people who currently review and merge pull requests in each Rust repository. Ask them when you want to contribute.
 
 | Repository | Maintainers |
 |---|---|
-| [tensor4all-rs](https://github.com/tensor4all/tensor4all-rs) | Hiroshi Shinaoka (lead), Satoshi Terasaki, Martin Mikkelsen |
-| [tenferro-rs](https://github.com/tensor4all/tenferro-rs) | Hiroshi Shinaoka (lead), Satoshi Terasaki, Ryo Watanabe, Jin-Guo Liu |
+| [tensor4all-rs](https://github.com/tensor4all/tensor4all-rs) | Hiroshi Shinaoka, Satoshi Terasaki, Martin Mikkelsen |
+| [tenferro-rs](https://github.com/tensor4all/tenferro-rs) | Hiroshi Shinaoka, Satoshi Terasaki, Ryo Watanabe, Jin-Guo Liu |
 | [tenferro-sci-rs](https://github.com/tensor4all/tenferro-sci-rs) | Hiroshi Shinaoka |
 | [tcontract-rs](https://github.com/tensor4all/tcontract-rs) | Jin-Guo Liu, Ryo Watanabe, Ning-Yuan Chen |
 | [tlinalg-rs](https://github.com/tensor4all/tlinalg-rs) | Jin-Guo Liu, Ryo Watanabe |
