@@ -4,6 +4,24 @@ We provide a list of references to the literature related to tensor cross interp
 
 *Please feel to contact us if you would like to add a relevant paper to this list or make a pull request [here](https://github.com/tensor4all/tensor4all.github.io).*
 
+* *Diagnosing phase transitions through time-scale entanglement*<br>
+Stefan Rohshap, Hirone Ishida, Frederic Bippus, Leonard M. Verhoff, Anna Kauch, Karsten Held, Hiroshi Shinaoka, Markus Wallerberger<br>
+[Phys. Rev. B 114, L291107 (2026)](https://doi.org/10.1103/znzs-rccp)<br>
+[arXiv:2507.11276](https://arxiv.org/abs/2507.11276)<br>
+This paper introduces entanglement between imaginary time scales, read off from the bond dimensions of quantics tensor trains, and shows that it is enhanced near phase transitions and crossovers.
+
+* *Entanglement across scales: Quantics tensor trains as a natural framework for renormalization*<br>
+Stefan Rohshap, Jheng-Wei Li, Alena Lorenz, Serap Hasil, Karsten Held, Anna Kauch, Markus Wallerberger<br>
+[Phys. Rev. Research 7, 043313 (2025)](https://doi.org/10.1103/qlrs-6f8t)<br>
+[arXiv:2507.19069](https://arxiv.org/abs/2507.19069)<br>
+This paper shows that the quantics tensor train technique is a real-space renormalization group method and uses it to study entanglement between length scales.
+
+* *Two-particle calculations with quantics tensor trains: Solving the parquet equations*<br>
+Stefan Rohshap, Marc K. Ritter, Hiroshi Shinaoka, Jan von Delft, Markus Wallerberger, Anna Kauch<br>
+[Phys. Rev. Research 7, 023087 (2025)](https://doi.org/10.1103/PhysRevResearch.7.023087)<br>
+[arXiv:2410.22975](https://arxiv.org/abs/2410.22975)<br>
+This paper solves the full set of parquet equations with quantics tensor trains and tensor cross interpolation.
+
 * *Tensor cross interpolation approach for quantum impurity problems based on the weak-coupling expansion*<br>
 Shuta Matsuura, Hiroshi Shinaoka, Philipp Werner, Naoto Tsuji<br>
 [Phys. Rev. B 111, 155150 (2025)](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.111.155150)<br>

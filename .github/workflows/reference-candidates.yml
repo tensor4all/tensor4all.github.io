@@ -1,0 +1,37 @@
+name: Reference candidates
+
+# Weekly arXiv sweep for papers that may belong on reference.md. Opens one
+# issue listing the candidates; opens nothing when there are none.
+on:
+  schedule:
+    - cron: "0 0 * * 1"   # Mondays 00:00 UTC (09:00 JST)
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back to search"
+        default: "7"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Search arXiv
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 scripts/arxiv_candidates.py "${{ inputs.days || '7' }}" > body.md
+      - name: Open an issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -s body.md ]; then
+            gh issue create --repo "${{ github.repository }}" \
+              --title "Reference candidates: week of $(date -u +%Y-%m-%d)" \
+              --body-file body.md
+          else
+            echo "No new candidates."
+          fi
