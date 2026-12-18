@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reimagining Scientific Computing: Numerical Software in the Era of Agentic AI</title>
+<meta name="description" content="A meetup on how agentic AI is changing the way we write, test, and maintain numerical and scientific software. February 17-18, 2027, RIKEN AIP, Nihonbashi, Tokyo.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1d1f23;
+    --muted: #5b616b;
+    --rule: #e3e5e8;
+    --accent: #1f5fa8;
+    --panel: #f5f7fa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15171a;
+      --fg: #e6e8eb;
+      --muted: #a0a6b0;
+      --rule: #2c3036;
+      --accent: #7fb0ec;
+      --panel: #1d2024;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  a { color: var(--accent); }
+  a:hover { text-decoration-thickness: 2px; }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  header.hero {
+    border-bottom: 1px solid var(--rule);
+    padding: 3.5rem 0 2.25rem;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.8125rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    padding: 0.1rem 0.7rem;
+    margin-bottom: 1rem;
+  }
+  h1 {
+    font-size: clamp(1.6rem, 4.5vw, 2.35rem);
+    line-height: 1.2;
+    margin: 0 0 1.25rem;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+  .facts { margin: 0; padding: 0; list-style: none; color: var(--fg); }
+  .facts li { margin: 0.15rem 0; display: grid; grid-template-columns: 4.5rem 1fr; }
+  .facts strong { color: var(--muted); font-weight: 500; }
+
+  nav.toc {
+    border-bottom: 1px solid var(--rule);
+    padding: 0.75rem 0;
+    font-size: 0.9375rem;
+  }
+  nav.toc ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+  nav.toc a { text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+
+  main section { padding: 2.25rem 0 0.5rem; scroll-margin-top: 1rem; }
+  h2 {
+    font-size: 1.3rem;
+    margin: 0 0 0.85rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 1rem; }
+
+  ul.people { list-style: none; margin: 0 0 1rem; padding: 0; }
+  ul.people li { padding: 0.45rem 0; border-bottom: 1px solid var(--rule); }
+  ul.people li:last-child { border-bottom: 0; }
+  .name { font-weight: 600; }
+  .aff { color: var(--muted); }
+  .role { color: var(--muted); font-size: 0.9375rem; font-style: italic; }
+  .note { color: var(--muted); font-style: italic; }
+
+  .tba {
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 1rem 1.1rem;
+    margin-bottom: 1rem;
+  }
+  .tba p:last-child { margin-bottom: 0; }
+
+  ul.plain { padding-left: 1.2rem; margin: 0 0 1rem; }
+  ul.plain li { margin: 0.3rem 0; }
+
+  footer {
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--rule);
+    padding: 1.5rem 0 2.5rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Reimagining Scientific Computing: Numerical Software in the Era of Agentic AI</h1>
+    <ul class="facts">
+      <li><strong>Dates</strong> February 17&ndash;18, 2027 (Wednesday&ndash;Thursday)</li>
+      <li><strong>Venue</strong> Open Space, RIKEN AIP, Nihonbashi, Tokyo</li>
+    </ul>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#venue">Venue</a></li>
+      <li><a href="#speakers">Invited speakers</a></li>
+      <li><a href="#programme">Programme and registration</a></li>
+      <li><a href="#practical">Practical information</a></li>
+      <li><a href="#organisers">Organisers</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      Agentic AI is changing the way we write, test, and maintain numerical and
+      scientific software. This meetup brings together people from high-performance
+      computing, computational physics, and machine learning to share experience and
+      discuss what this shift means for our software, our methods, and our communities.
+    </p>
+    <p>
+      The meeting is informal rather than a formal workshop: a small number of invited
+      talks and contributed talks, with plenty of time for discussion. Capacity is
+      about 50 people.
+    </p>
+  </section>
+
+  <section id="venue">
+    <h2>Venue</h2>
+    <p>
+      Open Space, RIKEN Center for Advanced Intelligence Project (AIP),
+      Nihonbashi, Tokyo.
+    </p>
+    <p>
+      Directions: <a href="https://aip.riken.jp/access/">RIKEN AIP access page</a>.
+    </p>
+  </section>
+
+  <section id="speakers">
+    <h2>Invited speakers</h2>
+    <ul class="people">
+      <li><span class="name">William Dawson</span> <span class="aff">(RIKEN R-CCS)</span></li>
+      <li><span class="name">Takahiro Katagiri</span> <span class="aff">(Nagoya University)</span></li>
+      <li><span class="name">Jae-Mo Lihm</span> <span class="aff">(Flatiron Institute)</span></li>
+      <li><span class="name">Daichi Mukunoki</span> <span class="aff">(Nagoya University)</span></li>
+      <li><span class="name">Kosuke Nakano</span> <span class="aff">(NIMS)</span></li>
+      <li><span class="name">Synge Todo</span> <span class="aff">(The University of Tokyo)</span></li>
+      <li><span class="name">Atsushi Togo</span> <span class="aff">(NIMS)</span></li>
+    </ul>
+    <p class="note">More speakers to be announced.</p>
+  </section>
+
+  <section id="programme">
+    <h2>Programme and registration</h2>
+    <div class="tba">
+      <p><strong>To be announced.</strong> The programme and registration details will be posted on this page.</p>
+      <p>A call for contributed talks will be posted later.</p>
+    </div>
+  </section>
+
+  <section id="practical">
+    <h2>Practical information</h2>
+    <ul class="plain">
+      <li>Coffee breaks and lunch boxes will be provided.</li>
+      <li>A catered dinner is planned at the venue on the first day (February 17).</li>
+      <li>Travel expenses are generally not covered.</li>
+      <li>Capacity is limited to about 50 participants.</li>
+    </ul>
+  </section>
+
+  <section id="organisers">
+    <h2>Organisers</h2>
+    <ul class="people">
+      <li><span class="name">Hiroshi Shinaoka</span> <span class="aff">(Saitama University)</span> <span class="role">&mdash; leading organiser</span></li>
+      <li><span class="name">Qibin Zhao</span> <span class="aff">(RIKEN AIP)</span> <span class="role">&mdash; host</span></li>
+      <li><span class="name">Tatsuya Yokota</span> <span class="aff">(Nagoya Institute of Technology)</span></li>
+      <li><span class="name">Wataru Mizukami</span> <span class="aff">(Osaka University)</span></li>
+      <li><span class="name">Kazuyoshi Yoshimi</span> <span class="aff">(ISSP, The University of Tokyo)</span></li>
+      <li><span class="name">Ken Inayoshi</span> <span class="aff">(Saitama University)</span></li>
+    </ul>
+    <p>With support from Yuning Qiu and Andong Wang (RIKEN AIP).</p>
+  </section>
+
+</main>
+
+
+</body>
+</html>
