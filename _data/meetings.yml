@@ -1,6 +1,10 @@
 # Monthly online meetings, newest first.
 # kind: developer | talk
 # time: shown for upcoming meetings only. Zoom links go to the mailing list, never here.
+- date: 2026-12-22
+  kind: developer
+  time: "14:00 CET / 08:00 EST / 22:00 JST"
+  note: The reorganized website, the software stack and the outlook for 2027, the agent swarm, the February workshop at RIKEN AIP, and organizing the monthly meetings.
 - date: 2026-11-24
   kind: developer
   note: Activity per month, colmat (the faer fork as its own library), the new logos, a new name for tensor4all-rs, the tenferro paper and tenferro-sci-rs.
