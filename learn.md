@@ -26,6 +26,11 @@ A pedagogical introduction to TCI and quantics tensor trains, with an overview o
     <a class="go" href="juliatutorials/index.html">Tutorials &rarr;</a>
   </div>
   <div class="card">
+    <h3>Rust examples</h3>
+    <p>Runnable tenferro-rs programs: physics-informed networks, neural ODEs, neural quantum states, DMFT and more.</p>
+    <a class="go" href="https://github.com/tensor4all/tenferro-examples">tenferro-examples &rarr;</a>
+  </div>
+  <div class="card">
     <h3>Lectures</h3>
     <p>Lecture notes on TCI and related tensor learning algorithms.</p>
     <a class="go" href="lecture/index.html">Lectures &rarr;</a>
